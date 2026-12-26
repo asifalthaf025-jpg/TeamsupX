@@ -8,8 +8,10 @@
 [![APK Size](https://img.shields.io/badge/APK%20size-2.72%20MiB%20(2.85%20MB)-orange)](#download--installation-guide)
 [![AndroidX](https://img.shields.io/badge/AndroidX-0%20classes%20(Pure%20SDK)-success)](#compatibility--tech-stack)
 [![License](https://img.shields.io/badge/license-Proprietary-red)](#security-privacy--license)
+[![Creator](https://img.shields.io/badge/Creator-A.Mohamed%20Asif%20(8th%20Student)-purple)](#creator)
 
 > **Build Provenance (embedded web runtime `assets/index.html`):** `TSX-108113F42FEA` · `v103 Protected` & `v104 Protected` · `TeamsupX · Asif Labs Co.`
+> **Created by:** **A.Mohamed Asif** — 8th Student (Asif Labs Co.)
 
 ---
 
@@ -207,4 +209,13 @@ Use the **Emergency Stop** control (`SpectraSafetyGate.triggerEmergencyStop` / `
 
 ---
 
-<p align="center"><b>TeamsupX · Asif Labs Co.</b> — All Rights Reserved</p>
+## 👨‍💻 Creator
+
+- **Name:** A.Mohamed Asif
+- **Role / Info:** 8th Student · Founder of **Asif Labs Co.**
+- **Project:** **TeamsupX** & **Spectra 2.0**
+- **Contact:** `asifalthaf025@gmail.com`
+
+---
+
+<p align="center"><b>TeamsupX · Asif Labs Co.</b> — Created by <b>A.Mohamed Asif</b> (8th Student) · All Rights Reserved</p>
