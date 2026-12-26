@@ -1,6 +1,6 @@
 # 🚀 TeamsupX
 
-**Gemini-style AI Chat, Agentic IDE, Google Workspace Hub, 3D Studio, and Spectra 2.0 On-Device Assistant for Android.**
+**Powered by Codra, Spectra, Spectra Thin 4.1, and Spectra Sculpt 2.1 — Agentic IDE, On-Device Assistant, 3D Studio, and Google Workspace Hub for Android.**
 
 [![Platform](https://img.shields.io/badge/Android-6.0%2B%20(API%2023--30)-3DDC84?logo=android&logoColor=white)](#compatibility--tech-stack)
 [![Package](https://img.shields.io/badge/package-com.asiflabsco.teamsup-4285F4)](#compatibility--tech-stack)
@@ -32,7 +32,7 @@
 Every feature listed below is verified directly against `TeamsupX-co04zj.apk` (`AndroidManifest.xml`, `classes.dex`, and embedded `assets/index.html`).
 
 ### 💬 Chat, Auth & Multi-Provider AI
-- **Gemini-Style Chat & Persistent Composer:** Clean chat experience (`tsV39GeminiCleanJs`, `tsV43PersistentComposerJs`, `tsChat20AgentsAndCloseGuardJs`) with an embedded HTML title `Teamsup v39 · Gemini-Style Chat, Task & Live`.
+- **AI Chat & Persistent Composer:** Clean, fast conversational experience (`tsV39GeminiCleanJs`, `tsV43PersistentComposerJs`, `tsChat20AgentsAndCloseGuardJs`) built around **Codra**, **Spectra Thin 4.1**, and **Spectra Sculpt 2.1**.
 - **Flexible Authentication:** Supports email, username, Supabase OAuth, and Google OAuth flows (`tsEmailAuthV9Js`, `tsSupabaseOAuthV8Js`, `tsV64UsernameAuthJs`, `tsV102GoogleOAuthMainLoginJs`, `tsV103LiveWebAndChromeOAuthFixJs`).
 - **25 AI Providers / Runtimes Referenced:**
   - Cloud APIs: **Gemini**, **OpenAI / ChatGPT**, **Anthropic / Claude**, **Groq**, **OpenRouter**, **Mistral**, **DeepSeek**, **Cerebras**, **Cohere**, **Perplexity**, **xAI / Grok**, **HuggingFace**, **NVIDIA NIM**, **SambaNova**, **Together**, **Fireworks**, **Qwen**, **GLM**, **Kimi / Moonshot**, **GitHub Models**, **Cloudflare Workers AI**, **Vertex**
