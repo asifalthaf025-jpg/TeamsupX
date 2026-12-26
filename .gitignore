@@ -1,0 +1,21 @@
+# Internal audit working directory (excluded from git tracking)
+_audit/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Temporary & local build artifacts
+*.tmp
+*.log
+*.bak
+.idea/
+.vscode/
+local.properties
+
+# Keep release APK tracked in releases/
+!releases/
+!releases/TeamsupX-co04zj.apk
